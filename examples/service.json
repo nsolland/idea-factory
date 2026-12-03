@@ -1,0 +1,17 @@
+{
+  "title": "Local repair booking service (synthetic example)",
+  "hypotheses": [
+    {"claim":"Customers will pay for convenient booking","status":"untested","evidence":[],"nextTest":"Interview ten prospective customers and test a real price offer"},
+    {"claim":"Repair shops can fulfill bookings reliably","status":"untested","evidence":[],"nextTest":"Run a small manual pilot with two shops"}
+  ],
+  "scenario":{
+    "schemaVersion":"parallel-futures.v1","scenarioId":"repair-pilot","seed":42,
+    "assumptions":["All numbers are invented comparison proxies, not observations"],
+    "initialState":{"value":0,"cost":0,"risk":0},
+    "scoreWeights":{"value":1,"cost":-1,"risk":-1},
+    "branches":[
+      {"branchId":"manual","label":"Manual pilot","speculative":true,"assumptions":["Small initial demand"],"actions":[{"actionId":"v","metric":"value","delta":20,"uncertainty":5,"reason":"Test demand"},{"actionId":"c","metric":"cost","delta":8,"uncertainty":2,"reason":"Manual operations"}]},
+      {"branchId":"app","label":"Build app first","speculative":true,"assumptions":["Customers adopt app"],"actions":[{"actionId":"v","metric":"value","delta":35,"uncertainty":15,"reason":"Possible higher reach"},{"actionId":"c","metric":"cost","delta":20,"uncertainty":5,"reason":"Build cost"},{"actionId":"r","metric":"risk","delta":10,"uncertainty":4,"reason":"Unvalidated adoption"}]}
+    ]
+  }
+}

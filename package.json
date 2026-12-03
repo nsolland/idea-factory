@@ -1,0 +1,1 @@
+{"name":"idea-factory","version":"0.1.0","private":true,"description":"Reproducible scenario testing for business ideas","type":"module","license":"MIT","engines":{"node":">=20"},"scripts":{"build":"tsc","test":"npm run build && node --test dist/test/*.test.js","evaluate":"node dist/src/cli.js"},"devDependencies":{"@types/node":"^20.17.0","typescript":"^5.9.3"}}
