@@ -92,3 +92,56 @@ exploratory modeling in [EMA Workbench](https://github.com/quaquel/EMAworkbench)
 and quality-diversity methods in [pyribs](https://github.com/icaros-usc/pyribs).
 This implementation is native TypeScript; no third-party implementation code
 is incorporated.
+
+## Discover missing mechanisms from observations
+
+If a simulator consistently fails to explain measured transitions, use the
+discovery engine to search for previously undeclared predictive structure.
+It derives candidate rules from residuals (observed minus predicted change)
+using only training groups. It compares linear responses, thresholds and
+threshold-gated linear responses, penalizing extra complexity. The locked
+candidate is evaluated against both the unchanged model and a constant
+residual correction on separate holdout groups. A candidate must reduce
+mean squared error by at least 10% versus both controls and improve at least
+two thirds of the holdout groups.
+
+Try a synthetic experiment with a mechanism deliberately omitted from the model:
+
+```sh
+npm run build
+node scripts/generate-discovery-example.mjs > observations.json
+npm run --silent discover -- observations.json > discovery.json
+npm run --silent benchmark:discovery -- 30
+```
+
+Input format: `mechanism-discovery.v1`, the existing `problem`, a `target`
+metric, and `training` / `holdout` arrays of independent observation groups
+with globally unique IDs. Each transition supplies `before`, `after`,
+`world`, `policy`, and optionally known `mechanisms` and a `shock`
+(all indices are zero-based). States must include every modeled metric.
+At least 3 groups and 30 transitions per split are required. The supplied
+context must describe the actual known interventions, not guesses chosen
+to improve fit.
+
+The output contains a SHA-256 bound receipt, the training-selected rule,
+holdout comparisons, per-group errors and, when supported, a native
+exploration `Mechanism`. Introduce the rule into the simulator as a
+hypothesis (not as established fact):
+
+```sh
+node -e 'const fs=require("fs"),i=JSON.parse(fs.readFileSync("observations.json")),r=JSON.parse(fs.readFileSync("discovery.json"));if(!r.mechanism)throw Error("No supported candidate");i.problem.mechanisms.push(r.mechanism);fs.writeFileSync("expanded-model.json",JSON.stringify(i.problem,null,2))'
+npm run --silent explore -- expanded-model.json 200
+```
+
+This is bounded symbolic discovery over observed metrics, not general
+causal identification. Hidden variables, delays, arbitrary nonlinear
+functions, and causal direction can remain unresolved. One-step holdout
+accuracy does not establish long-horizon accuracy. Do not recycle the
+holdout to tune the search. Keep independent groups genuinely independent;
+unique IDs alone cannot establish independence. Use interventions and
+fresh groups to distinguish competing explanations before trusting a rule.
+
+The [synthetic discovery benchmark](benchmarks/mechanism-discovery-v1.json)
+tests masked linear, threshold and gated responses against exact-null,
+noise, constant-bias and distribution-shift controls. It independently
+executes every accepted rule in the simulator to verify compilation.

@@ -32,3 +32,15 @@ search, then replay important candidates and remove individual mechanisms.
 Revise assumptions and repeat only when the new model can distinguish a
 meaningful hypothesis. Record the input, seed, budget and receipt. Use
 `npm run --silent benchmark -- 30 200` for a reproducible two-domain comparison.
+
+## Discover missing mechanisms
+
+If measured transitions disagree with a world model, use
+`npm run --silent discover -- observations.json` after building.
+Generate a synthetic example with
+`node scripts/generate-discovery-example.mjs > observations.json`.
+Use independent training and holdout groups, accurate context and
+unmodified observations. Never tune on the holdout. Treat an emitted
+mechanism as an executable hypothesis; test competing explanations
+with new interventions and assess multi-step behavior before accepting it.
+The benchmark is `npm run --silent benchmark:discovery -- 30`.

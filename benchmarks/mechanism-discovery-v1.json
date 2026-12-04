@@ -1,0 +1,2299 @@
+[
+  {
+    "kind": "threshold",
+    "seeds": 30,
+    "supported": 30,
+    "rejected": 0,
+    "noCandidate": 0,
+    "meanImprovement": 0.9991534780437169,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991197943158715,
+        "replayMse": 0.0035056338176432445
+      },
+      {
+        "seed": 1,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9990847095991032,
+        "replayMse": 0.0036944543382780772
+      },
+      {
+        "seed": 2,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991636458634429,
+        "replayMse": 0.0033400622715522455
+      },
+      {
+        "seed": 3,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9992047153226041,
+        "replayMse": 0.003205754137523952
+      },
+      {
+        "seed": 4,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991983096911066,
+        "replayMse": 0.0032232257017145677
+      },
+      {
+        "seed": 5,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9992392037690159,
+        "replayMse": 0.003047673214220016
+      },
+      {
+        "seed": 6,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991491942416441,
+        "replayMse": 0.0034064088836889767
+      },
+      {
+        "seed": 7,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991101413892765,
+        "replayMse": 0.0035712733573981074
+      },
+      {
+        "seed": 8,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991055177462539,
+        "replayMse": 0.003594937673844639
+      },
+      {
+        "seed": 9,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.999075932623924,
+        "replayMse": 0.003693174976688625
+      },
+      {
+        "seed": 10,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991053297229253,
+        "replayMse": 0.0035947985319654996
+      },
+      {
+        "seed": 11,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991474188926784,
+        "replayMse": 0.0034097922250379232
+      },
+      {
+        "seed": 12,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9990814947761155,
+        "replayMse": 0.0036714415468657984
+      },
+      {
+        "seed": 13,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991900285628764,
+        "replayMse": 0.0032643869850826008
+      },
+      {
+        "seed": 14,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991586020987325,
+        "replayMse": 0.0033284710086953816
+      },
+      {
+        "seed": 15,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991649153046716,
+        "replayMse": 0.0033515560998158096
+      },
+      {
+        "seed": 16,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991442240571337,
+        "replayMse": 0.003405142183487437
+      },
+      {
+        "seed": 17,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9992057713656076,
+        "replayMse": 0.003196149973283935
+      },
+      {
+        "seed": 18,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.999139763041846,
+        "replayMse": 0.00342883851371827
+      },
+      {
+        "seed": 19,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9992352417632151,
+        "replayMse": 0.0030645799390590033
+      },
+      {
+        "seed": 20,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991754461718995,
+        "replayMse": 0.003318850789152454
+      },
+      {
+        "seed": 21,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991971821238764,
+        "replayMse": 0.003222890214876783
+      },
+      {
+        "seed": 22,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991222607308167,
+        "replayMse": 0.003535749010546414
+      },
+      {
+        "seed": 23,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991778547653264,
+        "replayMse": 0.003293162053494535
+      },
+      {
+        "seed": 24,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.99919119363842,
+        "replayMse": 0.0032312028746596362
+      },
+      {
+        "seed": 25,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991755364514839,
+        "replayMse": 0.00329507281108848
+      },
+      {
+        "seed": 26,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991026575010765,
+        "replayMse": 0.003573584153058473
+      },
+      {
+        "seed": 27,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.999170351655842,
+        "replayMse": 0.003315018238285472
+      },
+      {
+        "seed": 28,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991284056077769,
+        "replayMse": 0.0034945735703081513
+      },
+      {
+        "seed": 29,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9991394985169421,
+        "replayMse": 0.003447926519762357
+      }
+    ]
+  },
+  {
+    "kind": "linear",
+    "seeds": 30,
+    "supported": 30,
+    "rejected": 0,
+    "noCandidate": 0,
+    "meanImprovement": 0.9992715277443875,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992497396483713,
+        "replayMse": 0.0034967558067107753
+      },
+      {
+        "seed": 1,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992091365495072,
+        "replayMse": 0.003655272654524694
+      },
+      {
+        "seed": 2,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992850885514172,
+        "replayMse": 0.003316919253314327
+      },
+      {
+        "seed": 3,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992977274212013,
+        "replayMse": 0.0032360711575107103
+      },
+      {
+        "seed": 4,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992986970071404,
+        "replayMse": 0.0032474584015954686
+      },
+      {
+        "seed": 5,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9993430627987182,
+        "replayMse": 0.003042434926413003
+      },
+      {
+        "seed": 6,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.999268374874116,
+        "replayMse": 0.003394088906828592
+      },
+      {
+        "seed": 7,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992592082893829,
+        "replayMse": 0.003446119783830127
+      },
+      {
+        "seed": 8,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.999231721419966,
+        "replayMse": 0.0035776236691438773
+      },
+      {
+        "seed": 9,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992048063136791,
+        "replayMse": 0.003695331616535501
+      },
+      {
+        "seed": 10,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992201458742949,
+        "replayMse": 0.0035982235581815793
+      },
+      {
+        "seed": 11,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992613147422885,
+        "replayMse": 0.0034303460795041207
+      },
+      {
+        "seed": 12,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992097672152392,
+        "replayMse": 0.003668807469216848
+      },
+      {
+        "seed": 13,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992814406928888,
+        "replayMse": 0.0033168858166117508
+      },
+      {
+        "seed": 14,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992832515364491,
+        "replayMse": 0.003353793392223335
+      },
+      {
+        "seed": 15,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992808841355371,
+        "replayMse": 0.0033287877332493494
+      },
+      {
+        "seed": 16,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992774716797984,
+        "replayMse": 0.003377171011640906
+      },
+      {
+        "seed": 17,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9993174449154212,
+        "replayMse": 0.0031584091065605235
+      },
+      {
+        "seed": 18,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992903617521746,
+        "replayMse": 0.0032982630490935743
+      },
+      {
+        "seed": 19,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.999341657432163,
+        "replayMse": 0.0030597534645332245
+      },
+      {
+        "seed": 20,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.999282708649975,
+        "replayMse": 0.0033118827439386337
+      },
+      {
+        "seed": 21,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.999304774201797,
+        "replayMse": 0.0032172796719295875
+      },
+      {
+        "seed": 22,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992428077722442,
+        "replayMse": 0.0034997207343847115
+      },
+      {
+        "seed": 23,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992891235231214,
+        "replayMse": 0.003293541047974376
+      },
+      {
+        "seed": 24,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9993054908053299,
+        "replayMse": 0.00323019543949989
+      },
+      {
+        "seed": 25,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992873077728854,
+        "replayMse": 0.003319663556175553
+      },
+      {
+        "seed": 26,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992354680838875,
+        "replayMse": 0.003561934799550679
+      },
+      {
+        "seed": 27,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992851209046724,
+        "replayMse": 0.00333046425886344
+      },
+      {
+        "seed": 28,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992470814366678,
+        "replayMse": 0.0034920476050856984
+      },
+      {
+        "seed": 29,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "linear",
+          "source": "demand"
+        },
+        "improvement": 0.9992546463312995,
+        "replayMse": 0.003456961149030541
+      }
+    ]
+  },
+  {
+    "kind": "gated",
+    "seeds": 30,
+    "supported": 30,
+    "rejected": 0,
+    "noCandidate": 0,
+    "meanImprovement": 0.9994890038989493,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994856774317512,
+        "replayMse": 0.0034971075561800458
+      },
+      {
+        "seed": 1,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994339303278578,
+        "replayMse": 0.0036353723439886926
+      },
+      {
+        "seed": 2,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994844142320195,
+        "replayMse": 0.0033527790274613385
+      },
+      {
+        "seed": 3,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994745161634021,
+        "replayMse": 0.0031521616661117414
+      },
+      {
+        "seed": 4,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994405203830571,
+        "replayMse": 0.0032163247731615114
+      },
+      {
+        "seed": 5,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995537083079947,
+        "replayMse": 0.003071901719283997
+      },
+      {
+        "seed": 6,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994577395168702,
+        "replayMse": 0.003374683100401559
+      },
+      {
+        "seed": 7,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994472049049865,
+        "replayMse": 0.003434233532602288
+      },
+      {
+        "seed": 8,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.999415293235904,
+        "replayMse": 0.0035675085114381683
+      },
+      {
+        "seed": 9,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994220462324276,
+        "replayMse": 0.003695515953880086
+      },
+      {
+        "seed": 10,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995073406970538,
+        "replayMse": 0.003561041473147401
+      },
+      {
+        "seed": 11,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995020530748111,
+        "replayMse": 0.003369509499489121
+      },
+      {
+        "seed": 12,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994581604259536,
+        "replayMse": 0.0036632944494596224
+      },
+      {
+        "seed": 13,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994874387615601,
+        "replayMse": 0.0032051877070048444
+      },
+      {
+        "seed": 14,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995675722717755,
+        "replayMse": 0.0033063460204603335
+      },
+      {
+        "seed": 15,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994408364687154,
+        "replayMse": 0.0033386495836644535
+      },
+      {
+        "seed": 16,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995319734030105,
+        "replayMse": 0.0033766625911443304
+      },
+      {
+        "seed": 17,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995290192956836,
+        "replayMse": 0.003221853119742082
+      },
+      {
+        "seed": 18,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995325310850985,
+        "replayMse": 0.0034348131854292463
+      },
+      {
+        "seed": 19,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995795424980587,
+        "replayMse": 0.003170870108022866
+      },
+      {
+        "seed": 20,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995033655319512,
+        "replayMse": 0.0032838618816892345
+      },
+      {
+        "seed": 21,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995239850414247,
+        "replayMse": 0.0032109294098386083
+      },
+      {
+        "seed": 22,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995065799837279,
+        "replayMse": 0.0035264599857300167
+      },
+      {
+        "seed": 23,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995187936189058,
+        "replayMse": 0.0033195079569731806
+      },
+      {
+        "seed": 24,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995269034146097,
+        "replayMse": 0.003241002800953493
+      },
+      {
+        "seed": 25,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994823339091141,
+        "replayMse": 0.0032975606022123483
+      },
+      {
+        "seed": 26,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9993858377015307,
+        "replayMse": 0.003520835521178245
+      },
+      {
+        "seed": 27,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994753709425739,
+        "replayMse": 0.0033067428689623956
+      },
+      {
+        "seed": 28,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9995185720474984,
+        "replayMse": 0.003519964703365694
+      },
+      {
+        "seed": 29,
+        "status": "holdout-supported-hypothesis",
+        "form": {
+          "kind": "gated-linear",
+          "source": "backlog",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": 0.9994768560591597,
+        "replayMse": 0.003443413375939084
+      }
+    ]
+  },
+  {
+    "kind": "null",
+    "seeds": 30,
+    "supported": 0,
+    "rejected": 0,
+    "noCandidate": 30,
+    "meanImprovement": null,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 1,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 2,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 3,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 4,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 5,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 6,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 7,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 8,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 9,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 10,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 11,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 12,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 13,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 14,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 15,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 16,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 17,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 18,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 19,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 20,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 21,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 22,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 23,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 24,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 25,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 26,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 27,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 28,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 29,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      }
+    ]
+  },
+  {
+    "kind": "noise",
+    "seeds": 30,
+    "supported": 0,
+    "rejected": 0,
+    "noCandidate": 30,
+    "meanImprovement": null,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 1,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 2,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 3,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 4,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 5,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 6,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 7,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 8,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 9,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 10,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 11,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 12,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 13,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 14,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 15,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 16,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 17,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 18,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 19,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 20,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 21,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 22,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 23,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 24,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 25,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 26,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 27,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 28,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 29,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      }
+    ]
+  },
+  {
+    "kind": "constant",
+    "seeds": 30,
+    "supported": 0,
+    "rejected": 0,
+    "noCandidate": 30,
+    "meanImprovement": null,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 1,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 2,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 3,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 4,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 5,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 6,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 7,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 8,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 9,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 10,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 11,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 12,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 13,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 14,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 15,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 16,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 17,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 18,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 19,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 20,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 21,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 22,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 23,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 24,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 25,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 26,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 27,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 28,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      },
+      {
+        "seed": 29,
+        "status": "no-structural-candidate",
+        "form": null,
+        "improvement": null,
+        "replayMse": null
+      }
+    ]
+  },
+  {
+    "kind": "shift",
+    "seeds": 30,
+    "supported": 0,
+    "rejected": 30,
+    "noCandidate": 0,
+    "meanImprovement": null,
+    "observationsPerSeed": 400,
+    "rows": [
+      {
+        "seed": 0,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9821342564277846,
+        "replayMse": null
+      },
+      {
+        "seed": 1,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.004780447285487,
+        "replayMse": null
+      },
+      {
+        "seed": 2,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0096081021176992,
+        "replayMse": null
+      },
+      {
+        "seed": 3,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0004319540233944,
+        "replayMse": null
+      },
+      {
+        "seed": 4,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.001153465139782,
+        "replayMse": null
+      },
+      {
+        "seed": 5,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.003950930173718,
+        "replayMse": null
+      },
+      {
+        "seed": 6,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9985776231296217,
+        "replayMse": null
+      },
+      {
+        "seed": 7,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9813450557670285,
+        "replayMse": null
+      },
+      {
+        "seed": 8,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.006003068879428,
+        "replayMse": null
+      },
+      {
+        "seed": 9,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9907112780069465,
+        "replayMse": null
+      },
+      {
+        "seed": 10,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9875129554232847,
+        "replayMse": null
+      },
+      {
+        "seed": 11,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.994347381395329,
+        "replayMse": null
+      },
+      {
+        "seed": 12,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9969583687232375,
+        "replayMse": null
+      },
+      {
+        "seed": 13,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0018799560133225,
+        "replayMse": null
+      },
+      {
+        "seed": 14,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9886374582999666,
+        "replayMse": null
+      },
+      {
+        "seed": 15,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.991327780653032,
+        "replayMse": null
+      },
+      {
+        "seed": 16,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.008029871000643,
+        "replayMse": null
+      },
+      {
+        "seed": 17,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.998922138010292,
+        "replayMse": null
+      },
+      {
+        "seed": 18,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.001613932248203,
+        "replayMse": null
+      },
+      {
+        "seed": 19,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9924034254347047,
+        "replayMse": null
+      },
+      {
+        "seed": 20,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0030586228214515,
+        "replayMse": null
+      },
+      {
+        "seed": 21,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9998282608504176,
+        "replayMse": null
+      },
+      {
+        "seed": 22,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.006508961164278,
+        "replayMse": null
+      },
+      {
+        "seed": 23,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9973141814395086,
+        "replayMse": null
+      },
+      {
+        "seed": 24,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0060811883264567,
+        "replayMse": null
+      },
+      {
+        "seed": 25,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9967979803426545,
+        "replayMse": null
+      },
+      {
+        "seed": 26,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9855129068914676,
+        "replayMse": null
+      },
+      {
+        "seed": 27,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9982957084631283,
+        "replayMse": null
+      },
+      {
+        "seed": 28,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "lt",
+            "value": 5.5
+          }
+        },
+        "improvement": -3.0109793356428396,
+        "replayMse": null
+      },
+      {
+        "seed": 29,
+        "status": "holdout-rejected",
+        "form": {
+          "kind": "threshold",
+          "gate": {
+            "metric": "demand",
+            "op": "gte",
+            "value": 5.5
+          }
+        },
+        "improvement": -2.9937385967989223,
+        "replayMse": null
+      }
+    ]
+  }
+]

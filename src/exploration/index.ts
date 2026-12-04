@@ -69,6 +69,23 @@ function apply(s: State, effects: Effect[]): State {
   for (const e of effects) d[e.metric]=checked((d[e.metric]??0)+e.delta+(e.source===undefined?0:s[e.source]*e.scale!));
   return Object.fromEntries(Object.keys(s).map(k=>[k,checked(s[k]+(d[k]??0))]));
 }
+function advance(p:Problem, rules:Rule[], before:State, shock?:number) {
+  const snapshot=shock===undefined?{...before}:apply(before,p.shocks[shock].effects);
+  const after=apply(snapshot,rules.filter(r=>!r.when||r.when.every(c=>condition(snapshot,c))).flatMap(r=>r.effects));
+  return {snapshot,after};
+}
+/** Validated one-step model for comparing predictions with observed transitions. */
+export function createTransitionModel(p:Problem) {
+  validate(p,1);
+  const keys=Object.keys(p.initial);
+  return (before:State,world:number,policy:number,mechanisms:number[]=[],shock?:number)=>{
+    if(!obj(before)||Object.keys(before).length!==keys.length||!keys.every(k=>Object.hasOwn(before,k)&&finite(before[k])))fail("Invalid observed state");
+    if(!int(world,0,p.worlds.length-1)||!int(policy,0,p.policies.length-1)||
+      !array(mechanisms,0,p.mechanisms.length)||!mechanisms.every(i=>int(i,0,p.mechanisms.length-1))||
+      new Set(mechanisms).size!==mechanisms.length||(shock!==undefined&&!int(shock,0,p.shocks.length-1)))fail("Invalid transition context");
+    return advance(p,[...p.worlds[world].rules,...mechanisms.flatMap(i=>p.mechanisms[i].rules),...p.policies[policy].rules],before,shock);
+  };
+}
 function simulate(p: Problem, c: Candidate, q: Policy, trace=false) {
   let state={...p.initial};
   const history: State[] = [];
@@ -76,9 +93,7 @@ function simulate(p: Problem, c: Candidate, q: Policy, trace=false) {
   const events=new Map(c.events.map(e=>[e.step,e.shock]));
   for(let t=0;t<p.horizon;t++){
     const shock=events.get(t);
-    if(shock!==undefined) state=apply(state,p.shocks[shock].effects);
-    // All mechanisms and policy actions read the same snapshot; effects are simultaneous.
-    state=apply(state,rr.filter(r=>!r.when||r.when.every(w=>condition(state,w))).flatMap(r=>r.effects));
+    state=advance(p,rr,state,shock).after;
     if(trace) history.push({...state});
   }
   const score=checked(Object.entries(p.weights).reduce((s,[k,w])=>s+state[k]*w,0));
