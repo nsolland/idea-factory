@@ -30,6 +30,10 @@ The deterministic Parallel Futures simulator is extracted from the MIT-licensed 
 
 A REHT Research Group open-source experiment. MIT license.
 
+## Research features on main
+
+The [v0.1.0 source release](https://github.com/rrglab/idea-factory/releases/tag/v0.1.0) includes the initial scenario evaluator. The exploration and mechanism-discovery commands below are available on the current main branch, not on that tag. They test bounded assumptions and hypotheses; they do not establish economic or causal outcomes.
+
 ## Exploratory simulation
 
 The original evaluator compares fixed branches. The exploratory engine instead
